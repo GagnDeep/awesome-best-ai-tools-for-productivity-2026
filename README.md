@@ -127,6 +127,17 @@ The **best AI tools for productivity** are those that automate repetitive tasks,
 - **Category:** ai-agents, conversational-ai, memory-systems
 - **Best for:** Building AI assistants, conversational interfaces, persistent context AI
 
+#### [Orkas](https://github.com/Orkas-AI/Orkas)
+> **Description:** Orkas is an open-source desktop workspace for organizing AI-assisted work around a project goal. The Commander coordinates specialist agents for research, documents, presentations, and other deliverables. A team member can supply project notes, ask for a sourced research brief, and then prepare an editable presentation from the findings in the same workspace. Project context keeps the relevant files and instructions together across conversations. Orkas can also run supported local coding assistants alongside its own specialists, so teams can review code changes and related documentation within one workflow. Model access is configurable.
+
+- **GitHub:** [github.com/Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)
+- **Stars:** 7,681 ⭐
+- **Language:** JavaScript
+- **License:** MIT
+- **Last Commit:** November 30, 2026
+- **Category:** ai-agents, multi-agent, productivity, local-first
+- **Best for:** Coordinating research, document work, and software development within a project
+
 #### [Unity-Skills](https://github.com/Besty0728/Unity-Skills)
 > **Description:** A collection of AI skills and capabilities designed for Unity game developers. These skills enable AI-powered features in Unity projects including intelligent NPCs, procedural content generation, and automated testing. Each skill is designed to be modular and easily integrated into existing Unity projects.
 
